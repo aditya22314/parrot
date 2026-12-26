@@ -4,9 +4,19 @@
 
 You wrote “We **might** ship Friday.” You asked for a more confident tone. Now your customer has an email that says “We **will** ship Friday.”
 
-Parrot is a writing skill for Claude, Codex and other AI assistants. It checks a rewrite against the original and fixes changes in meaning before you see the draft. You can also give it two versions and ask what changed.
+Parrot is a writing skill for Claude, Codex and other AI assistants. It checks each edit against your original and helps preserve what you meant.
 
 [Download for Claude](https://raw.githubusercontent.com/aditya22314/parrot/main/downloads/parrot.zip) · [Read the entire skill](skills/parrot/SKILL.md) · [MIT license](LICENSE)
+
+## What changes in a rewrite?
+
+| Original | Risky rewrite | Parrot-style rewrite |
+| --- | --- | --- |
+| Our team plan costs $8 a month for each person. | $8 a month **per team** | $8 a month **per person** |
+| An agent will reply to your ticket within two business days. | We’ll **fix it** within 48 hours. | We’ll **reply** within two **business days**. |
+| The patch passed our Linux tests. We haven’t tried it on Windows or macOS. | The patch **only works on Linux**. | **Passed Linux tests.** Windows and macOS are untested. |
+
+For a team of six, that first rewrite makes a **$48 monthly bill** look like $8.
 
 ## Install
 
