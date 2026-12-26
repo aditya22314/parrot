@@ -6,7 +6,7 @@ You wrote “We **might** ship Friday.” You asked for a more confident tone. N
 
 Parrot is a writing skill for Claude, Codex and other AI assistants. It checks a rewrite against the original and fixes changes in meaning before you see the draft. You can also give it two versions and ask what changed.
 
-[Download for Claude](https://github.com/aditya22314/parrot/releases/latest/download/parrot.zip) · [Read the entire skill](skills/parrot/SKILL.md) · [MIT license](LICENSE)
+[Download for Claude](https://raw.githubusercontent.com/aditya22314/parrot/main/downloads/parrot.zip) · [Read the entire skill](skills/parrot/SKILL.md) · [MIT license](LICENSE)
 
 ## Install
 
@@ -16,7 +16,7 @@ For Claude Code, Codex and other agents supported by the [Skills CLI](https://gi
 npx skills add aditya22314/parrot --skill parrot
 ```
 
-For **Claude on the web**, upload [parrot.zip](https://github.com/aditya22314/parrot/releases/latest/download/parrot.zip) under **Customize → Skills → + → Upload a skill** and enable it.
+For **Claude on the web**, upload [parrot.zip](https://raw.githubusercontent.com/aditya22314/parrot/main/downloads/parrot.zip) under **Customize → Skills → + → Upload a skill** and enable it.
 
 <details>
 <summary>Install by hand or use a chat without skill support</summary>
