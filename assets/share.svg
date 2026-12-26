@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 640" width="1280" height="640">
+  <rect fill="#fff4d9" width="1280" height="640"/>
+  <image x="55" y="34" width="369" height="120" xlink:href="parrot.svg"/>
+  <g font-family="Liberation Sans" fill="#161c26">
+    <text x="1195" y="109" text-anchor="end" font-family="Liberation Mono" font-size="25">github.com/aditya22314/parrot</text>
+    <g font-family="Liberation Serif" font-weight="bold" font-size="128" letter-spacing="-3">
+      <text x="76" y="390">We</text>
+      <text x="283" y="390">will</text>
+      <text x="516" y="390">ship Friday.</text>
+    </g>
+    <g fill="none" stroke="#f33b1b" stroke-linecap="round" stroke-width="10">
+      <path d="M271 363Q362 348 485 340"/>
+      <path d="M359 298L379 272L395 298" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <text x="368" y="246" text-anchor="middle" font-family="Liberation Serif" font-size="91" font-weight="bold" font-style="italic" letter-spacing="-3" transform="rotate(-6 368 246)" fill="#084fc6">might</text>
+    <path stroke="#161c26" stroke-width="2.5" d="M82 466H1196"/>
+    <text x="80" y="540" font-weight="bold" font-size="41" letter-spacing="-1">You asked for a rewrite. You got a deadline.</text>
+    <text x="82" y="589" font-size="30">Parrot checks AI rewrites for changes in meaning.</text>
+  </g>
+</svg>

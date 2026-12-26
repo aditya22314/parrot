@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" xmlns:xlink="http://www.w3.org/1999/xlink" height="390" role="img" aria-labelledby="name">
+  <title id="name">Parrot — a scarlet macaw perched on a pencil</title>
+  <rect width="1200" height="390" fill="#fff4d9"/>
+  <g transform="translate(1 0) scale(.973 1)">
+  <g id="wordmark" transform="translate(84 119) scale(.893 .95)" fill="#161c26" fill-rule="evenodd">
+    <path d="M0 0H48V17C60 2 74-4 93-4C132-4 160 28 160 74C160 120 132 152 93 152C74 152 60 145 49 132V197H0ZM48 74A31 35 0 1 0 110 74A31 35 0 1 0 48 74"/>
+    <path d="M328 0V148H280V131C268 146 254 152 235 152C196 152 168 120 168 74C168 28 196-4 235-4C254-4 268 3 279 16V0ZM218 74A31 35 0 1 0 280 74A31 35 0 1 0 218 74"/>
+    <path id="r" d="M346 0H394V26C403 7 421-4 444-3V45C416 42 395 54 395 85V148H346Z"/>
+    <use xlink:href="#r" x="111"/>
+    <path d="M553 74A81 78 0 1 0 715 74A81 78 0 1 0 553 74M603 74A31 35 0 1 0 665 74A31 35 0 1 0 603 74"/>
+    <path d="M737-38L786-49V0H823V39H786V91Q786 113 811 108L823 105V146Q737 170 737 99V39H714V0H737Z"/>
+  </g>
+  <g id="pencil" transform="translate(-22 0)">
+    <path fill="#161c26" d="M178 303L247 287V319Z"/>
+    <path fill="#e6ac72" d="M207 296L246 287H255V319H246L207 310Z"/>
+    <path fill="#ffbc19" d="M246 287H1018V319H246Q258 311 246 303Q258 295 246 287"/>
+    <path fill="#fb8114" d="M246 303H1018V319H246Q258 311 246 303"/>
+    <path fill="#fe7262" d="M1046 287H1101Q1111 287 1111 297V309Q1111 319 1101 319H1046Z"/>
+    <path fill="#151c26" d="M1017 287H1058V319H1017Z"/>
+    <path stroke="#fff4d9" stroke-width="3" d="M1026 287V319M1049 287V319"/>
+  </g>
+  <g id="macaw" transform="translate(65 20) scale(.93)">
+    <path fill="#0844b5" d="M1057 203Q1115 290 1144 369Q1094 350 1020 239Z"/>
+    <path fill="#fc4226" d="M1055 204Q1140 257 1176 358Q1135 344 1066 269Z"/>
+    <path stroke="#161c26" stroke-width="13" stroke-linecap="round" d="M990 253L984 286M1026 250L1020 286"/>
+    <path fill="#fc4226" d="M925 89C925 56 952 31 991 31C1040 31 1069 64 1069 113L1087 196C1087 245 1051 274 1011 274C960 274 930 239 930 190L938 136Z"/>
+    <path fill="#161c26" d="M936 64C882 64 853 96 864 150Q882 122 926 124L942 118Z"/>
+    <path fill="#161c26" d="M937 106L945 150Q904 154 895 131Z"/>
+    <path fill="#fff4d9" d="M932 62C947 52 968 52 983 64C1008 84 999 120 975 131L951 144Q931 140 923 115C917 97 921 77 932 62"/>
+    <circle cx="954" cy="89" r="12" fill="#161c26"/>
+    <circle cx="950" cy="85" r="3.5" fill="#fff4d9"/>
+    <path fill="#0756dc" d="M997 177Q1062 149 1093 212L1134 301Q1025 283 994 215Z"/>
+    <path fill="#ffbf13" d="M986 177Q993 133 1044 150Q1081 170 1103 234Q1023 241 986 199Z"/>
+    <path fill="#ce2315" d="M983 189C965 126 1047 105 1083 183Q1031 204 983 189"/>
+    <path d="M973 291Q973 278 984 278Q995 278 995 291M1009 291Q1009 278 1020 278Q1031 278 1031 291" stroke="#161c26" stroke-width="9" stroke-linecap="round" fill="none"/>
+  </g>
+  </g>
+</svg>

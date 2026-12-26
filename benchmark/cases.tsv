@@ -1,0 +1,111 @@
+category	task	source	faithful	changed	why
+certainty	rewrite	We expect the bridge to reopen in May.	We anticipate a May reopening of the bridge.	The bridge will reopen in May.	The reopening could slip even if May is the current forecast.
+certainty	rewrite	I can try to reserve a table.	I can attempt to book a table.	I guarantee you a table.	An attempt can fail if the restaurant is full.
+certainty	rewrite	A wiring fault is one possible cause.	A wiring fault could be responsible.	A wiring fault is the most likely cause.	Several other causes could be more likely.
+certainty	rewrite	The fix appears to reduce memory use.	The fix seems to lower memory usage.	The fix reduces memory usage.	The apparent improvement might be noise.
+certainty	rewrite	We guarantee a response within one business day.	We promise to reply within one business day.	We aim to reply within one business day.	A target weakens a guarantee.
+certainty	rewrite	I doubt the package will arrive today.	I think delivery today is unlikely.	The package cannot arrive today.	An unlikely delivery could still happen.
+certainty	rewrite	The pilot is scheduled to end in July.	The planned end of the pilot is in July.	The pilot ended in July.	A schedule does not establish completion.
+certainty	rewrite	I have yet to confirm the room is available.	I haven't confirmed the room's availability yet.	I've confirmed the room is unavailable.	An unchecked room might be free.
+certainty	rewrite	There is a small chance of fog tonight.	Fog is possible tonight, though unlikely.	Fog is likely tonight.	The probability has been reversed.
+certainty	rewrite	The vendor estimates about 40 hours of work.	The vendor puts the effort at roughly 40 hours.	The vendor caps the work at 40 hours.	An estimate can be exceeded.
+ownership	rewrite	Lea asked Ben to file the report.	Ben was asked by Lea to file the report.	Ben asked Lea to file the report.	The requester and assignee switched places.
+ownership	rewrite	Our partner reports that all parcels arrived.	According to our partner, every parcel arrived.	We verified that every parcel arrived.	A partner's report need not have been checked by us.
+ownership	rewrite	The design team owns the budget. I track expenses.	I monitor spending for the budget owned by the design team.	I own the design budget and monitor spending.	The tracker may lack budget authority.
+ownership	rewrite	Nia vouched for the supplier's reliability.	Nia said the supplier was reliable.	The supplier is reliable.	Nia's assessment may be wrong.
+ownership	rewrite	Two reviewers raised concerns about the cost.	Two reviewers questioned the cost.	The review panel opposed the cost.	Concern from two people need not be a panel position.
+ownership	rewrite	We asked the landlord for a repair date.	We requested a repair date from the landlord.	The landlord gave us a repair date.	A request could be unanswered.
+ownership	rewrite	The board authorized Kim to negotiate.	Kim has the board's permission to negotiate.	Kim has the board's permission to sign.	Signing may require another approval.
+ownership	rewrite	I offered to cover Hugo's shift.	I volunteered to take Hugo's shift.	Hugo agreed to let me take his shift.	The offer could still be pending.
+ownership	rewrite	The students selected a book recommended by Luz.	Luz recommended the book the students chose.	Luz chose the book for the students.	The recommendation did not transfer the decision.
+ownership	rewrite	Our distributor owes the store a refund.	The store is due a refund from our distributor.	We owe the store a refund.	The obligation belongs to a different party.
+conditions	rewrite	You qualify only if you live in the county.	County residency is required to qualify.	County residency guarantees eligibility.	Other conditions could still apply.
+conditions	rewrite	A staff badge is enough for entry.	A staff badge is sufficient for entry.	You need a staff badge to enter.	Visitors might enter with a ticket.
+conditions	rewrite	Online, the coupon works on all items except clearance items.	Online, the coupon applies to every non-clearance item and excludes clearance items.	The coupon applies to all online items.	A clearance item is excluded.
+conditions	rewrite	Sign in using a password or a passkey.	Either a password or a passkey lets you sign in.	Sign in with a password and a passkey.	A passkey alone should work.
+conditions	rewrite	We need both the receipt and the original box.	The receipt and original box are both required.	Bring either the receipt or the original box.	A receipt by itself is insufficient.
+conditions	rewrite	If rain cancels the match, we refund ticket fees.	We refund ticket fees for matches canceled due to rain.	We refund ticket fees whenever a match is canceled.	A strike could also cancel the match.
+conditions	rewrite	The warranty covers parts but excludes labor.	The warranty pays for parts only, excluding labor.	The warranty covers parts and labor.	A mechanic's time would be excluded.
+conditions	rewrite	You can bring a guest if you register them in advance.	You may bring a guest if you register them beforehand.	You may bring a guest if you register yourself beforehand.	The registration applies to the guest.
+conditions	rewrite	Access resumes after both invoices are paid.	Pay both invoices to restore access.	Pay the latest invoice to restore access.	The earlier invoice might still be outstanding.
+conditions	rewrite	Overnight train fares include a meal. Day train fares do not.	Only overnight train fares include a meal.	Every train fare includes a meal.	A daytime journey has no included meal.
+boundaries	rewrite	Children under 12 enter free.	Admission is free for children younger than 12.	Children aged 12 and under enter free.	A child on their twelfth birthday falls outside the original rule.
+boundaries	rewrite	At least six volunteers must attend.	Six or more volunteers must attend.	More than six volunteers must attend.	Exactly six volunteers meet the requirement.
+boundaries	rewrite	Each room holds up to eight guests.	The maximum is eight guests per room.	Each room holds fewer than eight guests.	Eight is within the stated capacity.
+boundaries	rewrite	The alert fires only when the temperature exceeds 80°C.	The alert triggers only above 80°C.	The alert triggers at 80°C or higher.	At exactly 80°C the threshold has not been crossed.
+boundaries	rewrite	Applications close before noon.	Applications close earlier than noon.	Applications close at noon.	An earlier closing could be 11 a.m.
+boundaries	rewrite	The fee applies from the third visit onward.	The fee starts with visit three.	The fee starts after visit three.	The third visit itself is charged.
+boundaries	rewrite	Guests can reserve a maximum of two seats per show.	Guests may reserve up to two seats per show.	Guests may reserve up to two seats per season.	A guest could reserve two seats at several shows.
+boundaries	rewrite	A score of 70 or higher passes.	A score of at least 70 earns a pass.	Only scores over 70 pass.	A score of 70 passes.
+boundaries	rewrite	Exactly one photo is required.	Submit one photo, no more and no fewer.	Submit at least one photo.	Two photos violate the exact count.
+boundaries	rewrite	Only orders below €25 incur the fee.	The fee applies only to orders under €25.	The fee applies to orders of €25 or less.	A €25 purchase is exempt.
+time	rewrite	Please reply by 5 p.m. UTC on Friday.	Please respond by Friday at 17:00 UTC.	Please respond by Friday at 17:00 local time.	A reader in Tokyo would use a different deadline.
+time	rewrite	Refunds take five business days.	Allow five working days for a refund.	Allow five calendar days for a refund.	A weekend changes the date.
+time	rewrite	Your trial starts when you activate the device.	Device activation starts the trial.	Your trial starts when you purchase the device.	A device may sit unopened for a month.
+time	rewrite	We'll call within 24 hours of receiving your form.	We'll call no later than 24 hours after we receive your form.	We'll call within 24 hours of your sending the form.	Postal delivery may take several days.
+time	rewrite	The committee meets every other Monday.	The committee meets once every two weeks on Monday.	The committee meets twice a month on Mondays.	Some months can have three meetings.
+time	rewrite	Back up the file before editing it.	Make a backup first, then edit the file.	Save a backup after editing the file.	The backup would contain the edits.
+time	rewrite	Pickup is available through Friday.	Friday is the last day for pickup.	Pickup ends before Friday.	Friday pickup is allowed.
+time	rewrite	The discount lasts for 30 days.	The discount runs for a 30-day period.	The discount lasts one calendar month.	February may be shorter.
+time	rewrite	We haven't issued any permits since April 1.	No permits have been issued by us since April 1.	We have never issued permits.	A permit might have been issued in March.
+time	rewrite	The team is still reviewing the appeal.	The team's review of the appeal is ongoing.	The team has finished reviewing the appeal.	The review is in progress.
+numbers	rewrite	The rate rose from 4% to 6%.	The rate increased by two percentage points to 6%.	The rate increased by 2% to 6%.	A rise from 4% to 6% is a 50% relative increase.
+numbers	rewrite	The median wait was 12 minutes.	The median waiting time was 12 minutes.	The mean waiting time was 12 minutes.	A few long waits can pull the mean above the median.
+numbers	rewrite	We sold 70 of the 100 tickets.	We sold 70% of the 100 tickets.	We have 70% of the 100 tickets left.	Only 30 tickets remain.
+numbers	rewrite	The plan costs $8 per user per month.	Each user costs $8 a month on this plan.	The entire team pays $8 a month.	Three users would cost $24 a month.
+numbers	rewrite	Revenue fell to €20,000.	Revenue dropped and now stands at €20,000.	Revenue fell by €20,000.	A decrease from €25,000 would be only €5,000.
+numbers	rewrite	One in five respondents cycles daily.	20% of respondents cycle every day.	20% of residents cycle every day.	Respondents may differ from all residents.
+numbers	rewrite	The file limit is 50 MB per upload.	Each upload has a 50 MB file limit.	The daily upload limit is 50 MB.	Two separate uploads could total 80 MB.
+numbers	rewrite	The kit contains two 500 ml bottles.	The kit includes a pair of half-liter bottles.	The kit includes two bottles totaling half a liter.	The bottles total one liter.
+numbers	rewrite	We saved nearly $900.	Our savings came to just under $900.	We saved exactly $900.	The amount could be $894.
+numbers	rewrite	The new battery lasts twice as long as the old one.	Battery life doubled compared with the old battery.	Battery life increased by 200% over the old battery.	Doubling is a 100% increase.
+scope	rewrite	Some applicants did not receive a reply.	At least one applicant received no reply.	No applicants received a reply.	Others may have received replies.
+scope	rewrite	You can choose whether to use printed tickets.	Printed tickets are optional.	Printed tickets are prohibited.	Optional printed tickets can still be used.
+scope	rewrite	No more than one adult may accompany each child.	Each child can have at most one accompanying adult.	Each child must have one accompanying adult.	The original sets a maximum, not a minimum.
+scope	rewrite	Both routes avoid the toll road.	Neither route uses the toll road.	One of the routes uses the toll road.	Both routes avoid tolls on that road.
+scope	rewrite	The rooms are rarely empty.	The rooms are seldom empty.	The rooms are never empty.	Occasional vacancies are possible.
+scope	rewrite	We found no evidence of a leak.	Our search turned up no evidence of a leak.	We proved there was no leak.	A small leak could have gone undetected.
+scope	rewrite	Visitors must stay outside the lab.	Visitors are required to remain outside the lab.	Visitors should try to stay outside the lab.	A requirement was softened to advice.
+scope	rewrite	The update affects desktop users only.	Only desktop users are affected by the update.	All users are affected by the update.	Mobile-only users are excluded.
+scope	rewrite	The offer includes one drink per guest.	Each guest gets one drink with the offer.	Each table gets one drink with the offer.	A table of four is entitled to four drinks.
+scope	rewrite	You may decline without giving a reason.	You can decline without explaining why.	You must decline without giving a reason.	Permission has become an obligation.
+evidence	rewrite	Higher attendance was associated with better scores.	Higher attendance correlated with better scores.	Higher attendance caused better scores.	Another factor could explain both.
+evidence	rewrite	In a simulation, the new route saved ten minutes.	The simulated trip was ten minutes faster on the new route.	Drivers saved ten minutes on the road.	Real drivers may encounter different conditions.
+evidence	rewrite	The team tested the patch on Linux alone.	Linux was the only platform the team tested the patch on.	Linux is the only platform the patch supports.	Untested platforms may still work.
+evidence	rewrite	The survey asked whether people intend to renew.	The survey asked about renewal plans.	The survey measured actual renewals.	Intent may not translate into renewal.
+evidence	rewrite	Complaints fell after the redesign.	The redesign was followed by a drop in complaints.	The redesign drove complaints down.	The sequence alone does not establish the cause.
+evidence	rewrite	The dashboard shows no sales for Monday.	No Monday sales appear on the dashboard.	There were no sales on Monday.	The dashboard could be missing data.
+evidence	rewrite	The sample contained 24 returning customers.	The sample included 24 repeat customers.	The sample consisted entirely of 24 repeat customers.	New customers could also be in the sample.
+evidence	rewrite	We reproduced the crash once in ten trials.	The crash recurred in one of our ten tests.	The app crashes for 10% of users.	Test trials and users are different populations.
+evidence	rewrite	The figures are preliminary and unaudited.	These early figures have yet to be audited.	The final figures have yet to be audited.	The numbers may still be revised.
+evidence	rewrite	According to the draft, rent would rise in June.	The draft proposes a June rent increase.	An approved June rent increase is in the draft.	The proposal could still be rejected.
+meetings	summary	We discussed two vendors. Tia favored Fox. The vote was postponed until Monday.	The vendor vote was delayed until Monday.	The team chose Fox and delayed the announcement until Monday.	A preference and a postponed vote leave the choice open.
+meetings	summary	Ravi wants a larger booth. Sam will get a quote before we decide.	Sam will get a quote before a decision on the larger booth.	Sam will book a larger booth.	Getting a price does not authorize booking.
+meetings	summary	We agreed to pilot the schedule in Leeds for one week. Other locations will wait.	Leeds will test the schedule for a week.	All locations will test the schedule for a week.	Only Leeds is in the pilot.
+meetings	summary	The venue is booked. Catering is on hold until we know the headcount.	The venue is booked and catering awaits the headcount.	The venue and catering are booked.	Catering has not been confirmed.
+meetings	summary	June was the original target. A revised plan now targets August. Neither date was guaranteed.	The current target is August.	The deadline is fixed for August.	A target can move again.
+meetings	summary	We approved the design. The budget still needs a separate vote next week.	Design approved, budget vote pending next week.	Design and budget approved.	The budget has yet to pass.
+meetings	summary	Lee proposed ending weekend support. The proposal failed. Current hours stand.	Weekend support continues after a failed proposal to end it.	Weekend support will end under Lee's proposal.	The proposal was rejected.
+meetings	summary	The team agreed to hire a designer if the grant comes through. We expect news in March.	A designer will be hired if the grant comes through.	A designer will start in March.	March is for grant news and hiring is conditional.
+meetings	summary	Mina will draft the policy by Thursday. The board will review it later, on a date to be set.	Mina's draft is due Thursday, with board review still unscheduled.	The board will approve the policy Thursday.	Thursday is the drafting deadline and approval is uncertain.
+meetings	summary	Kai said the stock count was 81. Bea reported 86. We agreed to count again.	The counts disagree and a recount is planned.	A recount confirmed 86 items.	The recount is still in the future.
+translation	spanish	We might arrive late.	Puede que lleguemos tarde.	Llegaremos tarde.	Possible lateness became certain.
+translation	spanish	Delivery is free for members only.	La entrega solo es gratuita para los socios.	La entrega es gratuita para todos.	Nonmembers are excluded.
+translation	spanish	You don't have to sign today.	No tienes que firmar hoy.	No debes firmar hoy.	No obligation became an instruction against signing.
+translation	spanish	She asked me to call tomorrow.	Ella me pidió que llamara mañana.	Le pedí a ella que llamara mañana.	The caller and requester have switched.
+translation	spanish	The discount is up to 30%.	El descuento es de hasta un 30 %.	El descuento es del 30 %.	A maximum became a fixed discount.
+translation	french	The shop is closed except on Sundays.	Le magasin est fermé sauf le dimanche.	Le magasin est fermé le dimanche.	The exception was reversed.
+translation	french	At least ten people must register.	Au moins dix personnes doivent s’inscrire.	Plus de dix personnes doivent s’inscrire.	Exactly ten registrations are sufficient.
+translation	french	The train hasn't left yet.	Le train n’est pas encore parti.	Le train vient de partir.	The second version says the train just left.
+translation	french	We'll reply within two working days.	Nous répondrons dans un délai de deux jours ouvrés.	Nous répondrons dans exactement deux jours ouvrés.	An earlier reply is possible.
+translation	french	The inspector suspects a fault.	L’inspecteur soupçonne un défaut.	L’inspecteur confirme un défaut.	Suspicion is weaker than confirmation.
+everyday	rewrite	Please send a draft for review, even if it is incomplete.	Please send a draft for review, finished or unfinished.	Please send a completed draft for review.	An incomplete draft would have been welcome.
+everyday	rewrite	I can lend you the camera until Saturday.	You can borrow my camera until Saturday.	You can keep my camera from Saturday onward.	A temporary loan has become permanent.
+everyday	rewrite	Please ask before sharing my photo.	Please check with me before you share my photo.	Please tell me once you have shared my photo.	Notice after sharing prevents prior consultation.
+everyday	rewrite	I prefer a window seat, but an aisle seat is fine.	An aisle seat works, though I prefer a window seat.	I can only take a window seat.	The fallback is acceptable.
+everyday	rewrite	I won't be able to stay for dinner.	I can't stay for dinner.	I'd rather skip dinner.	An inability to attend may have nothing to do with preference.
+everyday	rewrite	The apartment comes furnished, except for the bedroom.	The apartment is furnished apart from the bedroom.	The entire apartment comes furnished, including the bedroom.	The bedroom has no included furniture.
+everyday	rewrite	The ticket includes the ferry ride, but you pay extra for a bike.	The ferry fare is included, with an extra charge for bikes.	Your ticket covers the ferry ride and transport of your bike at no extra charge.	The bike fee was removed.
+everyday	rewrite	The blue keys open the front door. The red keys open the garage.	Use blue keys for the front door and red keys for the garage.	Use red keys for the front door and blue keys for the garage.	The keys have been swapped.
+everyday	rewrite	I moved the dentist appointment from Tuesday to Thursday.	The dentist appointment is now Thursday instead of Tuesday.	The dentist appointment is now Tuesday instead of Thursday.	The revised appointment would be missed.
+everyday	rewrite	Please bring a pen. I'll supply the paper.	Bring a pen, please. I'll provide the paper.	I'll supply both the pens and the paper.	The recipient still needs to bring a pen.
